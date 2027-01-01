@@ -1,0 +1,3650 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01T23:49:17+01:00",
+  "timeZone": "Europe/Zurich",
+  "venues": [
+    {
+      "id": "oleolebar",
+      "kind": "bar",
+      "name": "Olé-Olé-Bar",
+      "address": {
+        "street": "Langstrasse",
+        "number": "138",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.38005824155,
+        "lon": 8.52805044158383
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ]
+      },
+      "website": "https://oleolebar.ch"
+    },
+    {
+      "id": "gonzoclub",
+      "kind": "club",
+      "name": "Gonzo",
+      "address": {
+        "street": "Langstrasse",
+        "number": "135",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.380061502778,
+        "lon": 8.5278435265759
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [
+          {
+            "open": "23:00",
+            "close": "04:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "23:00",
+            "close": "04:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "23:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "23:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://gonzoclub.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/gonzoclubzh/",
+        "facebook": "https://www.facebook.com/TheGonzoClub/"
+      },
+      "specialties": [
+        "dj"
+      ]
+    },
+    {
+      "id": "stereobar",
+      "kind": "bar",
+      "name": "Stereo",
+      "address": {
+        "street": "Brauerstrasse",
+        "number": "36",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3778011195226,
+        "lon": 8.52726269716702
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          {
+            "open": "19:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "19:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "19:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.stereo-bar.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/stereozuerich"
+      },
+      "specialties": [
+        "dj"
+      ],
+      "signatureDrinks": [
+        {
+          "name": "YUZU MULE"
+        },
+        {
+          "name": "STEREO SPRITZ"
+        },
+        {
+          "name": "DETROIT DAIQUIRI"
+        },
+        {
+          "name": "PALOMA 36"
+        },
+        {
+          "name": "CLOVER CLUB"
+        }
+      ]
+    },
+    {
+      "id": "kashemebar",
+      "kind": "bar",
+      "name": "Kasheme",
+      "address": {
+        "street": "Neugasse",
+        "number": "56",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3827811148772,
+        "lon": 8.52953629684748
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "03:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "15:00",
+            "close": "03:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "15:00",
+            "close": "00:00"
+          }
+        ]
+      },
+      "website": "https://kasheme.com",
+      "specialties": [
+        "live-music"
+      ],
+      "signatureDrinks": [
+        {
+          "name": "Shoji"
+        },
+        {
+          "name": "Brown Sugar"
+        },
+        {
+          "name": "Kita-Kita"
+        },
+        {
+          "name": "Mystic Brew"
+        },
+        {
+          "name": "Ring My Bell"
+        },
+        {
+          "name": "Padam Padam"
+        },
+        {
+          "name": "Thyme Out"
+        },
+        {
+          "name": "Teardrop"
+        }
+      ]
+    },
+    {
+      "id": "mataharibar",
+      "kind": "bar",
+      "name": "Mata Hari Bar",
+      "address": {
+        "street": "Langstrasse",
+        "number": "237",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3840714430236,
+        "lon": 8.53096013067459
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "03:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "19:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.matahari-bar.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/matahari_bar_zurich",
+        "facebook": "https://www.facebook.com/mataharibarzurich"
+      }
+    },
+    {
+      "id": "plazaclub",
+      "kind": "club",
+      "name": "Plaza Klub",
+      "address": {
+        "street": "Badenerstrasse",
+        "number": "109",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3741846930486,
+        "lon": 8.52475962614358
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          {
+            "open": "22:00",
+            "close": "04:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "23:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "23:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.plaza-zurich.ch",
+      "specialties": [
+        "photo-booth",
+        "dj"
+      ]
+    },
+    {
+      "id": "plazabar",
+      "kind": "bar",
+      "name": "Plaza Bar",
+      "address": {
+        "street": "Badenerstrasse",
+        "number": "109",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3741846930486,
+        "lon": 8.52475962614358
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://plazabar.ch",
+      "specialties": [
+        "food"
+      ],
+      "signatureDrinks": [
+        {
+          "name": "Sabit's Touch"
+        },
+        {
+          "name": "Tennessee Treasurer"
+        },
+        {
+          "name": "Cherry Noir"
+        },
+        {
+          "name": "Pisco vs Mezcal"
+        },
+        {
+          "name": "Quaterina's Candy Martini"
+        },
+        {
+          "name": "Botanical Salonique"
+        },
+        {
+          "name": "Plaza Queen"
+        },
+        {
+          "name": "Oak and Hazel"
+        }
+      ]
+    },
+    {
+      "id": "longstreetbar",
+      "kind": "club",
+      "name": "Longstreet Bar",
+      "address": {
+        "street": "Langstrasse",
+        "number": "92",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3785170887396,
+        "lon": 8.52691683068547
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [
+          {
+            "open": "20:00",
+            "close": "02:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "20:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://longstreetbar.ch",
+      "social": {
+        "facebook": "https://www.facebook.com/people/Longstreet-Bar/100063667475149/"
+      },
+      "specialties": [
+        "dj"
+      ]
+    },
+    {
+      "id": "stubaclub",
+      "kind": "club",
+      "name": "Stubä",
+      "address": {
+        "street": "Brauerstrasse",
+        "number": "42",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3780678736439,
+        "lon": 8.52709116742349
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "18:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "18:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.stube.me",
+      "specialties": [
+        "dj"
+      ]
+    },
+    {
+      "id": "kauzclub",
+      "kind": "club",
+      "name": "Kauz",
+      "address": {
+        "street": "Ausstellungsstrasse",
+        "number": "21",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3815628211943,
+        "lon": 8.53692818593881
+      },
+      "openingHours": {
+        "fri": [
+          {
+            "open": "22:00",
+            "close": "07:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "22:00",
+            "close": "07:00"
+          }
+        ]
+      },
+      "website": "https://www.kauzig.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/kauzzuerich"
+      },
+      "specialties": [
+        "dj"
+      ],
+      "signatureDrinks": [
+        {
+          "name": "FAULENZER"
+        },
+        {
+          "name": "ALCHEMIST"
+        },
+        {
+          "name": "TAUMLER"
+        },
+        {
+          "name": "SCHREBERGARTEN"
+        },
+        {
+          "name": "BITTER LIEBER (VIRGIN)"
+        }
+      ]
+    },
+    {
+      "id": "fattonybar",
+      "kind": "bar",
+      "name": "Fat Tonys",
+      "address": {
+        "street": "Langstrasse",
+        "number": "135",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3800676516302,
+        "lon": 8.52780493086975
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "03:30"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "03:30"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://fat-tony.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/fattonyzh/",
+        "facebook": "https://www.facebook.com/fattonyzuerich/"
+      },
+      "specialties": [
+        "food"
+      ]
+    },
+    {
+      "id": "gleisbar",
+      "kind": "bar",
+      "name": "Gleis",
+      "address": {
+        "street": "Zollstrasse",
+        "number": "121",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3814894552106,
+        "lon": 8.52963799156506
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "10:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "10:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "10:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "10:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "10:00",
+            "close": "01:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "10:00",
+            "close": "01:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.dasgleis.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/das_gleis/"
+      }
+    },
+    {
+      "id": "chicagobar",
+      "kind": "bar",
+      "name": "Chicago Bar",
+      "address": {
+        "street": "Neugasse",
+        "number": "50",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3825969262353,
+        "lon": 8.52993819071307
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "16:00",
+            "close": "03:00"
+          }
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "stazioneparadisobar",
+      "kind": "bar",
+      "name": "Stazione Paradiso",
+      "address": {
+        "street": "Wasserwerkstrasse",
+        "number": "89A",
+        "zip": "8037",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3868237621181,
+        "lon": 8.53389951986346
+      },
+      "website": "https://stazioneparadiso.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/stazione_paradiso_zh",
+        "facebook": "https://www.facebook.com/stazione.paradiso.zh/"
+      },
+      "specialties": [
+        "pop-up"
+      ]
+    },
+    {
+      "id": "heldenbarclub",
+      "kind": "club",
+      "name": "Heldenbar",
+      "address": {
+        "street": "Sihlquai",
+        "number": "240",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3877860152492,
+        "lon": 8.52972915757324
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [
+          {
+            "open": "20:00",
+            "close": "03:00"
+          }
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      },
+      "website": "https://www.heldenbar.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/heldenbar_zh",
+        "facebook": "https://www.facebook.com/heldenbar"
+      },
+      "specialties": [
+        "dj",
+        "live-music",
+        "table-soccer"
+      ]
+    },
+    {
+      "id": "provitreffclub",
+      "kind": "club",
+      "name": "Provitreff",
+      "address": {
+        "street": "Sihlquai",
+        "number": "240",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3877860152492,
+        "lon": 8.52972915757324
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "21:00",
+            "close": "04:00"
+          }
+        ],
+        "tue": [],
+        "wed": [
+          {
+            "open": "20:00",
+            "close": "03:00"
+          }
+        ],
+        "thu": [],
+        "fri": [
+          {
+            "open": "22:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "22:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://provitreff.ch",
+      "specialties": [
+        "dj",
+        "live-music",
+        "table-soccer"
+      ]
+    },
+    {
+      "id": "planet5club",
+      "kind": "club",
+      "name": "Planet 5",
+      "address": {
+        "street": "Sihlquai",
+        "number": "240",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.387375337572,
+        "lon": 8.53040363960974
+      },
+      "website": "https://www.planet5.ch"
+    },
+    {
+      "id": "riffraffbar",
+      "kind": "bar",
+      "name": "Riffraff Bar",
+      "address": {
+        "street": "Neugasse",
+        "number": "57",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.382793466476,
+        "lon": 8.52904416261823
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": []
+      },
+      "website": "https://www.riffraff-houdini.ch/de-ch/kinobar/riffraff-kinobar.html"
+    },
+    {
+      "id": "internationalbeerbar",
+      "kind": "bar",
+      "name": "The International Beer Bar",
+      "address": {
+        "street": "Luisenstrasse",
+        "number": "7",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3829239891508,
+        "lon": 8.52871845629638
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ]
+      },
+      "website": "https://www.theinternational.ch",
+      "social": {
+        "facebook": "https://www.facebook.com/theinternationalbeerbar"
+      },
+      "specialties": [
+        "food",
+        "cigar-bar"
+      ]
+    },
+    {
+      "id": "rockbar",
+      "kind": "bar",
+      "name": "Rockbar Neugasshof",
+      "address": {
+        "street": "Neugasse",
+        "number": "35",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3820917470716,
+        "lon": 8.53042350120827
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "09:00",
+            "close": "01:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "09:00",
+            "close": "01:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "09:00",
+            "close": "01:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "09:00",
+            "close": "01:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "09:00",
+            "close": "01:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "09:00",
+            "close": "01:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "09:00",
+            "close": "01:00"
+          }
+        ]
+      },
+      "website": "http://www.neugasshof.ch"
+    },
+    {
+      "id": "ambossrampebar",
+      "kind": "bar",
+      "name": "Amboss Rampe",
+      "address": {
+        "street": "Zollstrasse",
+        "number": "80",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.381198455051,
+        "lon": 8.53177532846853
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ]
+      },
+      "website": "https://ambossrampe.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/ambossrampe/?hl=de"
+      },
+      "specialties": [
+        "ping-pong",
+        "live-music",
+        "food"
+      ]
+    },
+    {
+      "id": "flamingoclub",
+      "kind": "club",
+      "name": "Flamingo Club",
+      "address": {
+        "street": "Limmatstrasse",
+        "number": "65",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3824510322836,
+        "lon": 8.53460014232816
+      },
+      "openingHours": {
+        "fri": [
+          {
+            "open": "22:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "22:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "04:00",
+            "close": "08:00"
+          }
+        ]
+      },
+      "website": "https://flamingoclub.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/flamingoclubzurich/",
+        "facebook": "https://www.facebook.com/Flamingoclubzurich/",
+        "tiktok": "https://www.tiktok.com/@flamingoclubzurich"
+      },
+      "genres": [
+        "latin",
+        "italian"
+      ]
+    },
+    {
+      "id": "cinchonabar",
+      "kind": "bar",
+      "name": "Cinchona Bar",
+      "address": {
+        "street": "Langstrasse",
+        "number": "150",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3806168736724,
+        "lon": 8.52841652286174
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "08:00",
+            "close": "01:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "08:00",
+            "close": "01:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "08:00",
+            "close": "01:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "08:00",
+            "close": "01:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "08:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "08:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "08:00",
+            "close": "01:00"
+          }
+        ]
+      },
+      "website": "https://25hours-hotels.com/zurich/langstrasse/restaurants-and-bars/cinchona-bar/"
+    },
+    {
+      "id": "dondeluisbar",
+      "kind": "bar",
+      "name": "Donde Luis",
+      "address": {
+        "street": "Militärstrasse",
+        "number": "114",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.379658469260235,
+        "lon": 8.52829775325564
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "11:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "12:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "12:00",
+            "close": "00:00"
+          }
+        ]
+      },
+      "website": "https://dondeluis.ch",
+      "specialties": [
+        "food"
+      ]
+    },
+    {
+      "id": "oldgregorybar",
+      "kind": "bar",
+      "name": "Old Gregory",
+      "address": {
+        "street": "Schöneggstrasse",
+        "number": "6",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3801251273829,
+        "lon": 8.52742169587215
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "06:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "06:00"
+          }
+        ]
+      },
+      "website": "https://oldgregorypub.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/oldgregorypub/",
+        "facebook": "https://www.facebook.com/OldGregoryPub/"
+      },
+      "specialties": [
+        "karaoke",
+        "food"
+      ]
+    },
+    {
+      "id": "tipsytigerbar",
+      "kind": "bar",
+      "name": "Tipsy Tiger",
+      "address": {
+        "street": "Langstrasse",
+        "number": "133",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.380077362681,
+        "lon": 8.52759803839674
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "01:30"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "02:30"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "02:30"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://tipsytiger.ch",
+      "specialties": [
+        "food"
+      ]
+    },
+    {
+      "id": "memphisbarclub",
+      "kind": "club",
+      "name": "Memphis Bar",
+      "address": {
+        "street": "Langstrasse",
+        "number": "119",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3792932579705,
+        "lon": 8.52732498201895
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "fri": [
+          {
+            "open": "00:00",
+            "close": "06:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "00:00",
+            "close": "06:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "00:00",
+            "close": "06:00"
+          }
+        ]
+      },
+      "website": "https://memphisbar.ch"
+    },
+    {
+      "id": "schneidereiclub",
+      "kind": "club",
+      "name": "Schneiderei Club",
+      "address": {
+        "street": "Langstrasse",
+        "number": "117",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37922480674262,
+        "lon": 8.52725611748969
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [],
+        "fri": [
+          {
+            "open": "22:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "22:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://schneiderei-club.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/schneiderei_club/",
+        "facebook": "https://www.facebook.com/vereinschneiderei/"
+      }
+    },
+    {
+      "id": "bar63bar",
+      "kind": "bar",
+      "name": "Bar 63",
+      "address": {
+        "street": "Rolandstrasse",
+        "number": "19",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37932220409853,
+        "lon": 8.52611405306272
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "01:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://bar63.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/bar63_zurich/"
+      }
+    },
+    {
+      "id": "spotbar",
+      "kind": "bar",
+      "name": "The Spot Bar",
+      "address": {
+        "street": "Rolandstrasse",
+        "number": "22",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37959036877815,
+        "lon": 8.52600518189888
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "18:00",
+            "close": "05:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "15:00",
+            "close": "05:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.thespotbar.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/thespot.zurich/",
+        "facebook": "https://www.facebook.com/people/BAR-the-SPOT/61554180024511/"
+      },
+      "specialties": [
+        "dj",
+        "live-music",
+        "karaoke"
+      ]
+    },
+    {
+      "id": "roxymusikbar",
+      "kind": "bar",
+      "name": "Roxy Musikbar",
+      "address": {
+        "street": "Zinistrasse",
+        "number": "7",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37966130927102,
+        "lon": 8.52617160828891
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.roxymusikbar.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/roxy_musikbar/",
+        "facebook": "https://www.facebook.com/roxymusikbar"
+      },
+      "specialties": [
+        "live-music",
+        "karaoke"
+      ]
+    },
+    {
+      "id": "torobar",
+      "kind": "bar",
+      "name": "Toro Bar",
+      "address": {
+        "street": "Schöneggstrasse",
+        "number": "25",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.380526290863024,
+        "lon": 8.52607130874106
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "05:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "16:00",
+            "close": "05:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ]
+      },
+      "website": "https://www.torobar.com",
+      "social": {
+        "instagram": "https://www.instagram.com/torobarzurich/"
+      },
+      "specialties": [
+        "food",
+        "karaoke"
+      ]
+    },
+    {
+      "id": "fuegolatinbar",
+      "kind": "bar",
+      "name": "Fuego Latin Bar",
+      "address": {
+        "street": "Schöneggstrasse",
+        "number": "23",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.380447872678396,
+        "lon": 8.52620066683243
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "00:00",
+            "close": "03:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "00:00",
+            "close": "06:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "00:00",
+            "close": "06:00"
+          }
+        ]
+      },
+      "genres": [
+        "latin"
+      ]
+    },
+    {
+      "id": "fluxbar",
+      "kind": "bar",
+      "name": "Flux Bar",
+      "address": {
+        "street": "Hohlstrasse",
+        "number": "48",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37784359543584,
+        "lon": 8.52589306814666
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "19:00",
+            "close": "01:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "19:00",
+            "close": "01:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "19:00",
+            "close": "01:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "19:00",
+            "close": "05:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "19:00",
+            "close": "05:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://fluxyouverymuch.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/flux_you_very_much"
+      },
+      "specialties": [
+        "dj",
+        "live-music"
+      ],
+      "signatureDrinks": [
+        {
+          "name": "Aphrodite Margarita"
+        },
+        {
+          "name": "Mare e Monti Sour"
+        },
+        {
+          "name": "Porcini Fizz"
+        },
+        {
+          "name": "Fig Baisl Fizz"
+        },
+        {
+          "name": "Chili Grapfruit Fizz (<0.5%)"
+        },
+        {
+          "name": "Umami Tropica (<0.5%)"
+        },
+        {
+          "name": "Butterfly Ginger Fizz (0%)"
+        },
+        {
+          "name": "Szechuan Peppermint Fluxprise (0%)"
+        }
+      ]
+    },
+    {
+      "id": "club04",
+      "kind": "club",
+      "name": "Club04",
+      "address": {
+        "street": "Brauerstrasse",
+        "number": "37",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37786323486694,
+        "lon": 8.5270503261509
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "fri": [
+          {
+            "open": "00:00",
+            "close": "08:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "00:00",
+            "close": "12:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "00:00",
+            "close": "14:00"
+          }
+        ]
+      },
+      "website": "https://club04.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/clubnullvier/"
+      },
+      "genres": [
+        "techno"
+      ],
+      "specialties": [
+        "dj",
+        "rave"
+      ]
+    },
+    {
+      "id": "raum84club",
+      "kind": "club",
+      "name": "Raum 84",
+      "address": {
+        "street": "Langstrasse",
+        "number": "84",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37790219989883,
+        "lon": 8.52662478197365
+      },
+      "openingHours": {
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "04:30"
+          }
+        ],
+        "sat": [
+          {
+            "open": "20:00",
+            "close": "04:30"
+          }
+        ]
+      },
+      "website": "https://raum-84.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/raum_84/"
+      },
+      "specialties": [
+        "dj",
+        "karaoke",
+        "table-soccer",
+        "ping-pong"
+      ]
+    },
+    {
+      "id": "elpresidenteclub",
+      "kind": "club",
+      "name": "El Presidente",
+      "address": {
+        "street": "Langstrasse",
+        "number": "80",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.377790004759305,
+        "lon": 8.52664936869171
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "14:00",
+            "close": "04:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "14:00",
+            "close": "04:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "14:00",
+            "close": "04:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "14:00",
+            "close": "04:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "14:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "14:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "04:00"
+          }
+        ]
+      },
+      "website": "https://el-presidente.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/el_presidente_2.0"
+      },
+      "genres": [
+        "latin"
+      ],
+      "specialties": [
+        "dj"
+      ]
+    },
+    {
+      "id": "otrobar",
+      "kind": "bar",
+      "name": "OTRO",
+      "address": {
+        "street": "Zwinglistrasse",
+        "number": "22",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.378446936649965,
+        "lon": 8.52879529057286
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://otro.bar",
+      "social": {
+        "instagram": "https://www.instagram.com/bar.otro/"
+      }
+    },
+    {
+      "id": "latebloomersbar",
+      "kind": "bar",
+      "name": "Late Bloomers",
+      "address": {
+        "street": "Dienerstrasse",
+        "number": "30",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.378001360081626,
+        "lon": 8.52851928363924
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "18:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://latebloomersthebar.com",
+      "social": {
+        "instagram": "https://www.instagram.com/latebloomers.zurich/",
+        "facebook": "https://www.facebook.com/latebloomersthebar"
+      },
+      "genres": [
+        "funk",
+        "soul"
+      ],
+      "specialties": [
+        "dj"
+      ],
+      "signatureDrinks": [
+        {
+          "name": "INCEPTION MARGARITA"
+        },
+        {
+          "name": "PACIFIC SERENITY 'THE LEGED OF TUPI'"
+        },
+        {
+          "name": "THE NOTORIOUS F.I.G."
+        },
+        {
+          "name": "\"THE G.O.A.T\""
+        },
+        {
+          "name": "FLEMINGS ELIXIR"
+        },
+        {
+          "name": "DUBAI DELIGHT"
+        },
+        {
+          "name": "PAPARA"
+        }
+      ]
+    },
+    {
+      "id": "nordenbar",
+      "kind": "bar",
+      "name": "Norden",
+      "address": {
+        "street": "Ankerstrasse",
+        "number": "123",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37692420326808,
+        "lon": 8.52843171091399
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ]
+      },
+      "website": "https://www.norden-bar.ch"
+    },
+    {
+      "id": "ipanemabar",
+      "kind": "bar",
+      "name": "Ipanema Bar",
+      "address": {
+        "street": "Müllerstrasse",
+        "number": "78",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37649511065665,
+        "lon": 8.52846070595542
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "18:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://ipanemabar-zurich.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/ipanemazurich/"
+      }
+    },
+    {
+      "id": "sonobar",
+      "kind": "bar",
+      "name": "Sono",
+      "address": {
+        "street": "Brauerstrasse",
+        "number": "29",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.377718435221574,
+        "lon": 8.52738932637438
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          {
+            "open": "19:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "20:00",
+            "close": "03:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "20:00",
+            "close": "03:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.sono-bar.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/sono_zuerich/"
+      },
+      "specialties": [
+        "dj"
+      ]
+    },
+    {
+      "id": "kirroyalbar",
+      "kind": "bar",
+      "name": "Kir Royal",
+      "address": {
+        "street": "Langstrasse",
+        "number": "62",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37696545800859,
+        "lon": 8.526106568742
+      },
+      "openingHours": {
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "19:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.kirroyal.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/kirroyal.bar",
+        "facebook": "https://www.facebook.com/kirroyal.bar"
+      },
+      "specialties": [
+        "dj",
+        "quiz-night"
+      ],
+      "signatureDrinks": [
+        {
+          "name": "KIR AUTOMNE"
+        },
+        {
+          "name": "RYE ESPRESSO MARTINI"
+        },
+        {
+          "name": "FALLING SOUR"
+        },
+        {
+          "name": "FAT WILLY"
+        },
+        {
+          "name": "PINK SHEEP"
+        },
+        {
+          "name": "ALMOST FAMOUS"
+        },
+        {
+          "name": "TOKYO COSMO"
+        },
+        {
+          "name": "MR. BRIGHTSIDE"
+        },
+        {
+          "name": "APRICOSMO"
+        },
+        {
+          "name": "RHABARBER COSMO"
+        },
+        {
+          "name": "HOLY BARBARIAN"
+        },
+        {
+          "name": "RIO SMASH"
+        }
+      ]
+    },
+    {
+      "id": "sportbar",
+      "kind": "bar",
+      "name": "Sport Bar",
+      "address": {
+        "street": "Kanzleistrasse",
+        "number": "76",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.376007209463516,
+        "lon": 8.52457087579593
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.sport-bar.ch"
+    },
+    {
+      "id": "centralbar",
+      "kind": "bar",
+      "name": "Central",
+      "address": {
+        "street": "Ankerstrasse",
+        "number": "65",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37516043524792,
+        "lon": 8.52585128805527
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.central-bar.ch"
+    },
+    {
+      "id": "kanzleiclub",
+      "kind": "club",
+      "name": "Kanzlei Club",
+      "address": {
+        "street": "Kanzleistrasse",
+        "number": "56",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37565507658058,
+        "lon": 8.52647832487051
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "fri": [
+          {
+            "open": "23:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "23:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.kanzlei.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/kanzleiclub/",
+        "tiktok": "https://www.tiktok.com/@kanzleiclub"
+      },
+      "specialties": [
+        "dj"
+      ]
+    },
+    {
+      "id": "sherifsbar",
+      "kind": "bar",
+      "name": "Sherif's Bar",
+      "address": {
+        "street": "Glasmalergasse",
+        "number": "2",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3744484804041,
+        "lon": 8.53001043836296
+      },
+      "specialties": [
+        "table-soccer"
+      ]
+    },
+    {
+      "id": "sionobar",
+      "kind": "bar",
+      "name": "Si o No",
+      "address": {
+        "street": "Ankerstrasse",
+        "number": "6",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.372716155340584,
+        "lon": 8.52391452128025
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "10:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "10:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "10:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "10:00",
+            "close": "01:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "10:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "11:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      "website": "https://siono.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/si_o_no_bar/"
+      },
+      "specialties": [
+        "food"
+      ]
+    },
+    {
+      "id": "felixbar",
+      "kind": "bar",
+      "name": "Felix",
+      "address": {
+        "street": "Kalkbreitstrasse",
+        "number": "8",
+        "zip": "8003",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37451771143375,
+        "lon": 8.52088251236771
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "23:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "23:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "23:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "19:00",
+            "close": "01:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "http://felix-zuerich.ch"
+    },
+    {
+      "id": "wohnzimmerbar",
+      "kind": "bar",
+      "name": "Wohnzimmer Bar",
+      "address": {
+        "street": "Kalkbreitstrasse",
+        "number": "10",
+        "zip": "8003",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.374237315404045,
+        "lon": 8.52008791051353
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "01:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "02:30"
+          }
+        ],
+        "sat": [
+          {
+            "open": "14:00",
+            "close": "02:30"
+          }
+        ],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "01:00"
+          }
+        ]
+      },
+      "website": "https://www.wohnzimmerbar.ch/de",
+      "social": {
+        "instagram": "https://www.instagram.com/wohnzimmerbar/"
+      }
+    },
+    {
+      "id": "houdinibar",
+      "kind": "bar",
+      "name": "Houdini",
+      "address": {
+        "street": "Badenerstrasse",
+        "number": "173",
+        "zip": "8003",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37481270718335,
+        "lon": 8.52024555284106
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "11:00",
+            "close": "00:00"
+          }
+        ]
+      },
+      "website": "https://www.riffraff-houdini.ch/de-ch/kinobar/houdini-kinobar.html"
+    },
+    {
+      "id": "dalisbar",
+      "kind": "bar",
+      "name": "Dalí's Bar",
+      "address": {
+        "street": "Meinrad-Lienert-Strasse",
+        "number": "17",
+        "zip": "8003",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37497617872658,
+        "lon": 8.51780036818602
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "17:30",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:30",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:30",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:30",
+            "close": "01:30"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:30",
+            "close": "01:30"
+          }
+        ],
+        "sun": [
+          {
+            "open": "16:30",
+            "close": "22:30"
+          }
+        ]
+      },
+      "website": "https://www.dalis.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/daliszuerich",
+        "facebook": "https://www.facebook.com/daliszuerich"
+      }
+    },
+    {
+      "id": "barmau",
+      "kind": "bar",
+      "name": "Bar Mau",
+      "address": {
+        "street": "Zypressenstrasse",
+        "number": "36",
+        "zip": "8003",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37706513738236,
+        "lon": 8.51257175459572
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "16:00",
+            "close": "23:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "16:00",
+            "close": "23:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "16:00",
+            "close": "23:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "23:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "23:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "14:00",
+            "close": "23:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "23:00"
+          }
+        ]
+      },
+      "website": "https://www.barmau.ch"
+    },
+    {
+      "id": "friedasbuexeclub",
+      "kind": "club",
+      "name": "Frieda's Büxe",
+      "address": {
+        "street": "Friedaustrasse",
+        "number": "23",
+        "zip": "8003",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37755924012925,
+        "lon": 8.51089466818644
+      },
+      "website": "https://friedasbuexe.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/friedasbuexe.ch/",
+        "tiktok": "https://www.tiktok.com/@friedasbuexe.ch"
+      },
+      "genres": [
+        "edm",
+        "techno",
+        "house"
+      ],
+      "specialties": [
+        "dj"
+      ]
+    },
+    {
+      "id": "piccologiardinobar",
+      "kind": "bar",
+      "name": "Piccolo Giardino",
+      "address": {
+        "street": "Schöneggplatz",
+        "number": "9",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.381002718565675,
+        "lon": 8.52575146818649
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "14:00",
+            "close": "00:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "00:00"
+          }
+        ]
+      },
+      "website": "https://piccologiardino.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/piccologiardinozh",
+        "facebook": "https://de-de.facebook.com/piccologiardino.ch/"
+      },
+      "specialties": [
+        "food"
+      ]
+    },
+    {
+      "id": "schnupfbar",
+      "kind": "bar",
+      "name": "Schnupf Bar",
+      "address": {
+        "street": "Neufrankengasse",
+        "number": "29",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.38109207132556,
+        "lon": 8.52625612585924
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://schnupf.bar",
+      "social": {
+        "instagram": "https://www.instagram.com/schnupfzuerich/"
+      },
+      "specialties": [
+        "food"
+      ]
+    },
+    {
+      "id": "marsbar",
+      "kind": "bar",
+      "name": "Mars Bar",
+      "address": {
+        "street": "Neufrankengasse",
+        "number": "15",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.38066891415915,
+        "lon": 8.52695725263796
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "16:00",
+            "close": "01:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "03:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "16:00",
+            "close": "03:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "17:00",
+            "close": "01:00"
+          }
+        ]
+      },
+      "website": "http://www.marsbar.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/marsbarzuerich/"
+      }
+    },
+    {
+      "id": "straussbar",
+      "kind": "bar",
+      "name": "Strauss",
+      "address": {
+        "street": "Langstrasse",
+        "number": "132",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37985602342325,
+        "lon": 8.52780846966468
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "06:00",
+            "close": "02:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "06:00",
+            "close": "02:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "06:00",
+            "close": "02:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "06:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "06:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "06:00",
+            "close": "04:00"
+          }
+        ]
+      },
+      "specialties": [
+        "darts",
+        "pool",
+        "table-soccer"
+      ]
+    },
+    {
+      "id": "hafenkneipebar",
+      "kind": "bar",
+      "name": "Hafenkneipe",
+      "address": {
+        "street": "Militärstrasse",
+        "number": "12",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37650610282907,
+        "lon": 8.53325976611523
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "16:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "16:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "18:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "http://hafenkneipe.info"
+    },
+    {
+      "id": "loftfivebar",
+      "kind": "bar",
+      "name": "Loft Five",
+      "address": {
+        "street": "Europaallee",
+        "number": "15",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37857409333538,
+        "lon": 8.53383023000516
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "11:30",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "11:30",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "11:30",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "11:30",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "11:30",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "10:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.loftfive.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/loftfive/",
+        "facebook": "https://www.facebook.com/loftfive/"
+      },
+      "specialties": [
+        "food"
+      ],
+      "signatureDrinks": [
+        {
+          "name": "IRON"
+        },
+        {
+          "name": "FIRE"
+        },
+        {
+          "name": "WATER"
+        },
+        {
+          "name": "EARTH"
+        },
+        {
+          "name": "WOOD"
+        }
+      ]
+    },
+    {
+      "id": "bierwerkzueribar",
+      "kind": "bar",
+      "name": "Bierwerk Züri",
+      "address": {
+        "street": "Gustav-Gull-Platz",
+        "number": "10",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37970042866759,
+        "lon": 8.53163059576562
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "14:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "14:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "14:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "14:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "14:00",
+            "close": "00:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "13:00",
+            "close": "00:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      "website": "https://www.bierwerkzueri.ch",
+      "specialties": [
+        "food"
+      ]
+    },
+    {
+      "id": "xtraclub",
+      "kind": "club",
+      "name": "X-TRA",
+      "address": {
+        "street": "Limmatstrasse",
+        "number": "118",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.384263085012776,
+        "lon": 8.53296329576573
+      },
+      "website": "https://www.x-tra.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/xtrazuerich",
+        "facebook": "https://www.facebook.com/XTRA.Zuerich?fref=ts"
+      }
+    },
+    {
+      "id": "xylobar",
+      "kind": "bar",
+      "name": "XYLO",
+      "address": {
+        "street": "Neugasse",
+        "number": "85",
+        "zip": "8005",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.38307092418098,
+        "lon": 8.52933586693039
+      },
+      "openingHours": {
+        "mon": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "17:00",
+            "close": "02:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://xylobar.com",
+      "social": {
+        "instagram": "https://www.instagram.com/xylo.bar/"
+      },
+      "signatureDrinks": [
+        {
+          "name": "LAZY DAISY"
+        },
+        {
+          "name": "MANGO WALK"
+        },
+        {
+          "name": "VIVES VERDE"
+        },
+        {
+          "name": "PINK TING"
+        },
+        {
+          "name": "GOLDEN LAMA"
+        },
+        {
+          "name": "WILLY TONKA"
+        }
+      ]
+    },
+    {
+      "id": "flussbar",
+      "kind": "bar",
+      "name": "Flussbar",
+      "address": {
+        "street": "Wasserwerkstrasse",
+        "number": "131",
+        "zip": "8037",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.389151906583656,
+        "lon": 8.52965983994356
+      },
+      "website": "https://www.flussssbar.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/flussssbar/",
+        "facebook": "https://www.facebook.com/flussssbar"
+      }
+    },
+    {
+      "id": "gregisdiscoclub",
+      "kind": "club",
+      "name": "Gregis Disco",
+      "address": {
+        "street": "Schöneggstrasse",
+        "number": "6",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.3801251273829,
+        "lon": 8.52742169587215
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [
+          {
+            "open": "19:00",
+            "close": "00:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "19:00",
+            "close": "00:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "21:00",
+            "close": "06:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "21:00",
+            "close": "06:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "17:00",
+            "close": "00:00"
+          }
+        ]
+      },
+      "website": "https://gregis-disco.ch",
+      "social": {
+        "instagram": "https://www.instagram.com/gregis_disco/",
+        "facebook": "https://www.facebook.com/people/Gregis-Disco/61557200669329/#"
+      },
+      "genres": [
+        "80s",
+        "90s",
+        "hip-hop",
+        "pop",
+        "techno"
+      ],
+      "specialties": [
+        "dj"
+      ]
+    },
+    {
+      "id": "raedliclub",
+      "kind": "club",
+      "name": "Raedli",
+      "address": {
+        "street": "Kurzgasse",
+        "number": "4",
+        "zip": "8004",
+        "city": "Zürich"
+      },
+      "location": {
+        "lat": 47.37724627398617,
+        "lon": 8.52763186989524
+      },
+      "openingHours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [
+          {
+            "open": "18:00",
+            "close": "01:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "19:00",
+            "close": "04:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "20:00",
+            "close": "04:00"
+          }
+        ],
+        "sun": []
+      },
+      "website": "https://www.raed.li",
+      "social": {
+        "instagram": "https://www.instagram.com/frau.raedli/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "files": {
+    "genres": "4deca3052833340bbfe85aaedee6b9a158b61fea06291397befe7a6826328fe3",
+    "specialties": "8517bc760c3c50724e8fdf56ab2da4a5ae7c8a6a4ea9ffde05b9b4246f29d4b1",
+    "venues": "2ee95b31585c1eb0111025f23bc98843e33288e83a9ff080cefd7bbfa23f0e3f",
+    "events": "4259b40d28ec9062e86c95cc6e51b67dc534dba248ecca5d586dccfb25b33823"
+  }
+}

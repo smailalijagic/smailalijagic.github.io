@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-25T12:00:00+01:00",
+  "specialties": [
+    { "id": "beer-pong", "name": { "en": "Beer Pong" } },
+    { "id": "chess", "name": { "en": "Chess" } },
+    { "id": "cigar-bar", "name": { "en": "Cigar Bar" } },
+    { "id": "darts", "name": { "en": "Darts", "fr": "Fléchettes", "it": "Freccette" } },
+    { "id": "dj", "name": { "en": "DJ" } },
+    { "id": "food", "name": { "en": "Food" } },
+    { "id": "karaoke", "name": { "en": "Karaoke", "fr": "Karaoké" } },
+    { "id": "live-music", "name": { "en": "Live Music" } },
+    { "id": "photo-booth", "name": { "en": "Photo Booth" } },
+    { "id": "ping-pong", "name": { "en": "Ping Pong" } },
+    { "id": "pool", "name": { "en": "Pool" } },
+    { "id": "pop-up", "name": { "en": "Pop Up" } },
+    { "id": "quiz-night", "name": { "en": "Quiz night" } },
+    { "id": "rave", "name": { "en": "Rave" } },
+    { "id": "romantic", "name": { "en": "Romantic" } },
+    { "id": "smoking-allowed", "name": { "en": "Smoking allowed" } },
+    { "id": "table-soccer", "name": { "en": "Table soccer", "de": "Töggelikasten", "fr": "Baby-foot", "it": "Calcetto" } },
+    { "id": "wine-bar", "name": { "en": "Wine Bar" } }
+  ]
+}
