@@ -84,8 +84,15 @@
             "$ref": "#/$defs/time"
           },
           "close": {
-            "$ref": "#/$defs/time",
-            "description": "If this is not later than open, the venue closes on the next day."
+            "anyOf": [
+              {
+                "$ref": "#/$defs/time"
+              },
+              {
+                "const": "late"
+              }
+            ],
+            "description": "If this is not later than open, the venue closes on the next day. late = until midnight for sure, possibly until 06:00."
           }
         }
       }
@@ -93,15 +100,6 @@
     "openingHours": {
       "type": "object",
       "additionalProperties": false,
-      "required": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun"
-      ],
       "properties": {
         "mon": {
           "$ref": "#/$defs/day"
@@ -124,7 +122,9 @@
         "sun": {
           "$ref": "#/$defs/day"
         }
-      }
+      },
+      "minProperties": 1,
+      "description": "Leave a day out if it is unknown. Use an empty list if it is closed."
     },
     "venue": {
       "type": "object",
